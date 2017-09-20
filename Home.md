@@ -6,4 +6,4 @@ Welcome to the GamesDevelopmentGroupWork wiki!
 * Chris
 
 # Smart Targets Week 2
-Half a word document that summarizes your idea for the game. Explain the pros and cons of using this idea. **Upload for Tuesday.**
+Half a word document that summarizes your idea for the game. Explain the pros and cons of using this idea. **Upload for Tuesday 26th.**
