@@ -10,6 +10,6 @@ Half a word document that summarizes your idea for the game. Explain the pros an
 
  # Smart Targets Week 3
 
-Robbie - Design basic characters look and skills/traits
-Stephen - Design different types of boats and weapons, and also how they will work
-Chris - Design a HUD for the game
+* Robbie - Design basic characters look and skills/traits
+* Stephen - Design different types of boats and weapons, and also how they will work
+* Chris - Design a HUD for the game
