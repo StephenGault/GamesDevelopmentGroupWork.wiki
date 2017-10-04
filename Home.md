@@ -1,5 +1,8 @@
 Welcome to the GamesDevelopmentGroupWork wiki!
 
+# Important Notice
+https://youtu.be/TVO1C6DvS1U
+
 # Members
 * Stephen
 * Robbie
