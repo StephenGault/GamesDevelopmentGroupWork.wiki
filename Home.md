@@ -26,8 +26,8 @@ Half a word document that summarizes your idea for the game. Explain the pros an
 * Chris - Hud Page
 
 # Smart Targets Week 5?
-Robbie - work on GDD
-Stephen - investigate blender for boat model, work on GDD
-Chris - investigate Unity/Unreal
+* Robbie - work on GDD
+* Stephen - investigate blender for boat model, work on GDD
+* Chris - investigate Unity/Unreal
 
 
