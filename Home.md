@@ -18,3 +18,11 @@ Half a word document that summarizes your idea for the game. Explain the pros an
 * Robbie - Design basic characters look and skills/traits
 * Stephen - Design different types of boats and weapons, and also how they will work
 * Chris - Design a HUD for the game
+
+# Smart Targets Week 4
+
+* Robbie - Character Page
+* Stephen - Weapons Page
+* Chris - Hud Page
+
+# Smart Targets Week 5?
