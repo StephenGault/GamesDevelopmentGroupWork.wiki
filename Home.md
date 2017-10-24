@@ -1,5 +1,6 @@
 Welcome to the GamesDevelopmentGroupWork wiki!
-
+# DEADLINE
+**DECEMBER 1st**
 # Important Notice
 [important](https://youtu.be/TVO1C6DvS1U)
 
